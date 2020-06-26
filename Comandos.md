@@ -6,6 +6,6 @@
 
 **git config --global user.name "CamiloBetancur"** nombre de usuario en toda la session
 
-**git config --global user.email jcbmdeveloper@gmail.com"** email del usuario en toda la session
+**git config --global user.email "jcbmdeveloper@gmail.com"** email del usuario en toda la session
 
 
