@@ -10,6 +10,14 @@
 
 **git config --global -e** muestra los datos de la configuracion de la cuenta de git
 
-**git init** clear carpeta git en el proyecto, se inicia el proyecto git
+**git init** clear carpeta git(oculta) en el proyecto, se inicia el proyecto git
+
+**git status** muestra estados de los archivos (rojos no agregados)(verdes agregados)
+
+**git add.** agrega los archivos, al darle **git status** ya saldrian verdes los rojos
+
+**git commit -m"mensaje commit".** registra los archivos.
+
+
 
 
