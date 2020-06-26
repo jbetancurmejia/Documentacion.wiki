@@ -22,6 +22,7 @@
 
 **git add nombrearchivo.md** agregar archivo al stage commit
 
+**git log** historial de commit con usuario
 
 
 
