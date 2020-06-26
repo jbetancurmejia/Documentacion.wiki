@@ -14,9 +14,13 @@
 
 **git status** muestra estados de los archivos (rojos no agregados)(verdes agregados)
 
-**git add.** agrega los archivos, al darle **git status** ya saldrian verdes los rojos
+**git add.** agrega todos los archivos, al darle **git status** ya saldrian verdes los rojos
 
 **git commit -m"mensaje commit".** registra los archivos.
+
+**git checkout --.** devuelve los cambios hasta el ultimo commit
+
+**git add nombrearchivo.md** agregar archivo al stage commit
 
 
 
