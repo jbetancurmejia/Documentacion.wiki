@@ -16,11 +16,19 @@
 
 **git add.** agrega todos los archivos, al darle **git status** ya saldrian verdes los rojos
 
+**git add --all** agregar todos los archivos al stage commit
+
 **git add nombrearchivo.md** agregar archivo al stage commit
 
-**git add .md** agregar todos los archivos de extension.md archivo al stage commit
+**git add *.md** agregar todos los archivos de extension.md dentro del directorio al stage commit
+
+**git add "*.md"** agregar todos los archivos de extension.md dentro del del proyecto  al stage commit
 
 **git add css/** agregar todos los archivos que se encuentren dentro de la carpeta css al stage commit
+
+**git add css/*.pdf** agregar todos los archivos que se encuentren dentro de la carpeta css y que tengan extension pdf al stage commit
+
+**git add <archivouno archivodos>** agrega litado dearchivos al stage commit
 
 **git commit -m"mensaje commit".** registra los archivos.
 
