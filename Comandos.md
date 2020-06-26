@@ -10,4 +10,6 @@
 
 **git config --global -e** muestra los datos de la configuracion de la cuenta de git
 
+**git init** clear carpeta git en el proyecto, se inicia el proyecto git
+
 
