@@ -8,4 +8,6 @@
 
 **git config --global user.email "jcbmdeveloper@gmail.com"** email del usuario en toda la session
 
+**git config --global -e** muestra los datos de la configuracion de la cuenta de git
+
 
