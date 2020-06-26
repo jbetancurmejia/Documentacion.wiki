@@ -16,13 +16,20 @@
 
 **git add.** agrega todos los archivos, al darle **git status** ya saldrian verdes los rojos
 
+**git add nombrearchivo.md** agregar archivo al stage commit
+
+**git add .md** agregar todos los archivos de extension.md archivo al stage commit
+
+**git add css/** agregar todos los archivos que se encuentren dentro de la carpeta css al stage commit
+
 **git commit -m"mensaje commit".** registra los archivos.
 
 **git checkout --.** devuelve los cambios hasta el ultimo commit
 
-**git add nombrearchivo.md** agregar archivo al stage commit
-
 **git log** historial de commit con usuario
+
+**git reset nombrearchivo.md** excluye archivo al stage commit
+
 
 
 
