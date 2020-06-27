@@ -44,6 +44,9 @@
 
 **git reset HEAD nombrearchivo.md** excluye archivo al stage commit
 
+**git checkout -- README.md** devuelve los cambios del archivo, ultimo commit
+
+
 **LOG**
 
 **git log** historial de commit con usuario
