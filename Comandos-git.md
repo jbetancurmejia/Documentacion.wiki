@@ -67,7 +67,7 @@
 
 **ERROR CRLF**
 
-git config core.autocrlf true
+**git config core.autocrlf true**
 
 **COMPARAR**
 
