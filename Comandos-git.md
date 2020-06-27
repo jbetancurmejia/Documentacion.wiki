@@ -16,9 +16,9 @@
 
 **git status** muestra estados de los archivos (rojos no agregados)(verdes agregados)
 
-** git status -s** (silence) muestra el estado de los archivos mas resumido (M modificado, Verde y rojo, R Renombrado)
+**git status -s** (silence) muestra el estado de los archivos mas resumido (M modificado, Verde y rojo, R Renombrado)
 
-** git status -s -b** (silence,branch) muestra el estado de los archivos mas resumido (M modificado, Verde y rojo, R Renombrado)
+**git status -s -b** (silence,branch) muestra el estado de los archivos mas resumido (M modificado, Verde y rojo, R Renombrado)
 
 **git add.** agrega todos los archivos, al darle **git status** ya saldrian verdes los rojos
 
@@ -53,9 +53,11 @@
 
 
 **ALIAS**
+
 **git config --global alias.lg "log --oneline --decorate --all --graph"** creación de alias
 
 **ERROR CRLF**
+
 git config core.autocrlf true
 
 
