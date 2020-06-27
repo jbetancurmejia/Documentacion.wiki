@@ -36,7 +36,11 @@
 
 **git add <archivouno archivodos>** agrega litado dearchivos al stage commit
 
+**git commit -am "comentario"** agrega los arvhivos y hace el commit al mismo tiempo
+
 **git commit -m"mensaje commit".** registra los archivos.
+
+**git commit --amend -m "Este si es el comentario adecuado"**
 
 **git checkout --.** devuelve los cambios hasta el ultimo commit
 
