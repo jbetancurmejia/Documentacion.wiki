@@ -50,6 +50,8 @@
 
 
 
+**ALIAS**
+**git config --global alias.lg "log --oneline --decorate --all --graph"** creación de alias
 
 **ERROR CRLF**
 git config core.autocrlf true
