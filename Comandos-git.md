@@ -40,4 +40,9 @@
 
 
 
+**ERROR CRLF**
+git config core.autocrlf true
+
+
+
 
