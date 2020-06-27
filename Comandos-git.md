@@ -42,6 +42,8 @@
 
 **git reset nombrearchivo.md** excluye archivo al stage commit
 
+**git reset HEAD nombrearchivo.md** excluye archivo al stage commit
+
 **LOG**
 
 **git log** historial de commit con usuario
@@ -59,6 +61,13 @@
 **ERROR CRLF**
 
 git config core.autocrlf true
+
+**COMPARAR**
+
+**git diff** muestra la modificaciones que se le ha realizado al archivo si no se ha agregado al staged
+
+**git diff --staged** muestra la modificaciones que se le ha realizado al archivo que se ha agregado al staged
+
 
 
 
