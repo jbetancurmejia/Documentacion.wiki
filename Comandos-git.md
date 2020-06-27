@@ -20,7 +20,7 @@
 
 **git add nombrearchivo.md** agregar archivo al stage commit
 
-**git add *.md** agregar todos los archivos de extension.md dentro del directorio al stage commit
+**git add *.md***  agregar todos los archivos de extension.md dentro del directorio al stage commit
 
 **git add "*.md"** agregar todos los archivos de extension.md dentro del del proyecto  al stage commit
 
