@@ -34,9 +34,12 @@
 
 **git checkout --.** devuelve los cambios hasta el ultimo commit
 
+**git reset nombrearchivo.md** excluye archivo al stage commit
+
 **git log** historial de commit con usuario
 
-**git reset nombrearchivo.md** excluye archivo al stage commit
+**git log --oneline** muestra una descripción mas corta de log
+
 
 
 
