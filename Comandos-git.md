@@ -8,7 +8,9 @@
 
 **git config --global user.email "jcbmdeveloper@gmail.com"** email del usuario en toda la session
 
-**git config --global -e** muestra los datos de la configuracion de la cuenta de git
+**git config --global -e** muestra los datos de la configuracion de la cuenta de git en un editor
+
+**git config --global -l** en linea de comandos
 
 **git init** clear carpeta git(oculta) en el proyecto, se inicia el proyecto git
 
