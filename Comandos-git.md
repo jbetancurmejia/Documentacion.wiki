@@ -36,9 +36,13 @@
 
 **git reset nombrearchivo.md** excluye archivo al stage commit
 
+**LOG**
+
 **git log** historial de commit con usuario
 
 **git log --oneline** muestra una descripción mas corta de log
+
+**git log --oneline --decorate --all --graph** log mas detallado
 
 
 
