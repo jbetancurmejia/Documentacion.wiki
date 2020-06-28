@@ -90,6 +90,12 @@
 
 **git reset --hard 7ff1a07** elimina o recupera los cambios hasta el commit indicado (luego de un reflog)
 
+**git mv destruir-mundo.txt salvar-mundo.txt** renombrar archivo en git, para conservar el historia de cambios
+
+**git rm salvar-mundo.txt** borrando archivo desde git
+
+
+
 
 
 
