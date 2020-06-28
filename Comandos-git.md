@@ -59,6 +59,8 @@
 
 **git log --oneline --decorate --all --graph** log mas detallado
 
+**git reflog** muestra todo el historial de cambias hasta los archivos borrados
+
 
 
 **ALIAS**
@@ -76,10 +78,22 @@
 **git diff --staged** muestra la modificaciones que se le ha realizado al archivo que se ha agregado al staged
 
 
-**RESET**
+**RESET**   por defecto es --mixed
+
 **git reset --soft HEAD^ ** deshace el penultimo commit
 
 **git reset --soft HEAD** deshace el ultimo commit
+
+**git reset --soft 4as3c6d9** deshace hasta el id del commit 
+
+**git reset --mixed 4as3c6d9** deshace hasta el id del commit 
+
+**git reset --hard 7ff1a07** elimina o recupera los cambios hasta el commit indicado (luego de un reflog)
+
+
+
+
+
 
 
 
