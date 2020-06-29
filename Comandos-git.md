@@ -96,6 +96,33 @@
 
 
 
+**RAMAS**
+
+**git branch** lista la ramas
+
+**git branch rama-villanos** crea una rama llama rama-villanos
+
+**git checkout rama-villanos** nos movemos para la rama que indicamos
+
+**git diff rama-villanos master** compara las dos ramas en indicadas en el comando
+
+**git merge rama-villanos** hibicados en la rama que queremos combinar le indicamos la rama con la cual queremos combinar
+
+**git branch -d rama-villanos** eliminamos rama villanos
+
+**TAG**
+**git tag** lista los tags
+
+**git tag superRelease** creación de tags
+
+**git tag -d superRelease** eliminamos tag superRelease
+
+
+
+
+
+
+
 
 
 
