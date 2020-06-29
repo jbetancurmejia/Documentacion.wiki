@@ -117,6 +117,20 @@
 
 **git tag -d superRelease** eliminamos tag superRelease
 
+**git tag -a v1.0.0.0 -m"Version 1.0.0"** agrega tag mas explicito con comentario
+
+**git tag -a v0.1.0 345d7de -m"Version alfa"** creamos un tag en un punto especifico por id de commit
+
+**git show v1.0.0** visualiza detalle de la version por nombre de tag
+
+
+
+
+
+
+
+
+
 
 
 
