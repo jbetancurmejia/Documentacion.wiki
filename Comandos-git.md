@@ -123,6 +123,25 @@
 
 **git show v1.0.0** visualiza detalle de la version por nombre de tag
 
+**GITHUB**
+**git remote add origin https://github.com/jbetancurmejia/udemy-heroes.git** 
+Agregamos un remote origin, la palabra origin puede cambiar pero se recomienda dejarlo asi,por defecto.
+
+**git remote** Visualiza los remote
+
+**git remote -v** Visualiza cual es el fetch(obtener) push(persistir)
+
+**git push -u origin master** sube el proyecto a la origin y rama master, la u es para grabar las credenciales.
+
+**git push --tags** Sube los tags al repositorio
+
+**git pull (origin master) ** obtiene los cambios si ya se guardaron las credenciales con -u no es necesario indicarlos de nuevo
+
+**git clone https://github.com/jbetancurmejia/udemy-heroes.git demo-10** clona el repositorio con todas las caracteristicas
+
+
+
+
 
 
 
