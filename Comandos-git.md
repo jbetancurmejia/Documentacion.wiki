@@ -135,7 +135,9 @@ Agregamos un remote origin, la palabra origin puede cambiar pero se recomienda d
 
 **git push --tags** Sube los tags al repositorio
 
-**git pull (origin master) ** obtiene los cambios si ya se guardaron las credenciales con -u no es necesario indicarlos de nuevo
+**git pull (origin master)** obtiene los cambios si ya se guardaron las credenciales con -u no es necesario indicarlos de nuevo
+
+**git fetch(origin master)** obtiene los cambios si ya se guardaron las credenciales con -u no es necesario indicarlos de nuevo si presenta conflictos el pull
 
 **git clone https://github.com/jbetancurmejia/udemy-heroes.git demo-10** clona el repositorio con todas las caracteristicas
 
