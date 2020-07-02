@@ -124,6 +124,7 @@
 **git show v1.0.0** visualiza detalle de la version por nombre de tag
 
 **GITHUB**
+
 **git remote add origin https://github.com/jbetancurmejia/udemy-heroes.git** 
 Agregamos un remote origin, la palabra origin puede cambiar pero se recomienda dejarlo asi,por defecto.
 
